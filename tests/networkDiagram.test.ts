@@ -120,13 +120,35 @@ describe('renderNetworkDiagram', () => {
             expect(positionOf('workforce')[1]).toBeLessThan(positionOf('hr')[1]);
         });
 
-        it('gives a node with more descendants a larger share of the ring, and keeps its children inside that share', () => {
+        it('gives a node whose descendants need more room a larger share of the ring, and keeps its children inside that share', () => {
             render();
 
-            // Human Resource has three of the four leaves, so its share is three quarters of the circle from the start.
-            expect(angleOf('hr')).toBeCloseTo((Math.PI * 2 * 0.75) / 2);
-            for (const modelId of ['workforce', 'learning', 'attendance']) expect(angleOf(modelId)).toBeLessThan(Math.PI * 2 * 0.75);
-            expect(angleOf('ledger')).toBeGreaterThan(Math.PI * 2 * 0.75);
+            // Shares run round the ring in order, so Human Resource's ends where Finance's begins: at twice its own angle.
+            const humanResourceShare = angleOf('hr') * 2;
+            expect(humanResourceShare).toBeGreaterThan(Math.PI);
+            for (const modelId of ['workforce', 'learning', 'attendance']) expect(angleOf(modelId)).toBeLessThan(humanResourceShare);
+            expect(angleOf('ledger')).toBeGreaterThan(humanResourceShare);
+        });
+
+        it('keeps the default ring gap while the nodes fit round the rings', () => {
+            render();
+
+            expect(distanceFromMiddle('hr')).toBeCloseTo(6);
+        });
+
+        it('keeps every node clear of its neighbours when one node has many descendants, widening the rings to fit', () => {
+            render(constructCrowdedData());
+
+            expect(distanceFromMiddle('area0')).toBeGreaterThan(6);
+            const drawn = rows().map((row, index) => ({ id: row.node.id, instance: instances()[index] }));
+            for (const [index, a] of drawn.entries()) {
+                const laterNodes = drawn.slice(index + 1);
+                for (const b of laterNodes) {
+                    if (!a.instance || !b.instance) throw new Error('A node was not drawn.');
+                    const distance = Math.hypot(...a.instance.position.map((value, axis) => value - (b.instance?.position[axis] ?? 0)));
+                    expect(distance, `${a.id} and ${b.id}`).toBeGreaterThan(a.instance.scale + b.instance.scale);
+                }
+            }
         });
 
         it('shares the first ring among several top nodes', () => {
@@ -241,6 +263,24 @@ function render(
     const renderTo = document.createElement('div');
     const handle = renderNetworkDiagram(diagramData, renderTo, onNodeClick ? { onNodeClick } : {});
     return { handle, renderTo };
+}
+
+// Twelve areas with one model each, as a context has, where one model is open with two entities of six events each.
+function constructCrowdedData(): NetworkDiagramData {
+    const crowded: NetworkDiagramData = { links: [], nodes: [{ id: 'top', level: 0 }] };
+    const add = (parentId: string, id: string, level: number): void => {
+        crowded.nodes.push({ id, level });
+        crowded.links.push({ source: parentId, target: id });
+    };
+    for (let areaIndex = 0; areaIndex < 12; areaIndex++) {
+        add('top', `area${String(areaIndex)}`, 1);
+        add(`area${String(areaIndex)}`, `model${String(areaIndex)}`, 2);
+    }
+    for (const entityId of ['entity0', 'entity1']) {
+        add('model0', entityId, 3);
+        for (let eventIndex = 0; eventIndex < 6; eventIndex++) add(entityId, `${entityId}event${String(eventIndex)}`, 4);
+    }
+    return crowded;
 }
 
 function lastView(): (typeof created.views)[number] {

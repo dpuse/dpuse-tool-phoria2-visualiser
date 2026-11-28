@@ -37,7 +37,7 @@ interface DiagramRow {
     childIndexes: number[];
     depth: number; // How many links the node is from the top of its tree, which may differ from its 'level'.
     index: number;
-    leafCount: number; // The nodes below it that have no children, or 1 for a node with none. Sets its share of the ring.
+    arcNeed: number; // The room the node and everything below it need round the ring, as an angle on a ring gap of 1. Sets its share of the ring.
     node: NetworkDiagramNode;
     position: Position;
 }
@@ -45,7 +45,8 @@ interface DiagramRow {
 // ── Constants ────────────────────────────────────────────────────────────────────────────────────────────────────────
 
 const DEFAULT_LEVEL = 1; // As in the d3 visualiser, so a node with no level looks the same in both.
-const RING_GAP = 6; // How much further from the middle each depth sits than the one above it.
+const MINIMUM_RING_GAP = 6; // How much further from the middle each depth sits than the one above it, unless the nodes need more room.
+const NODE_GAP = 1.6; // The clear space kept between two neighbours on a ring.
 const TIER_GAP = 2.5; // How much lower each depth sits than the one above it.
 
 const COLOR = {
@@ -149,7 +150,7 @@ export function renderNetworkDiagram(data: NetworkDiagramData, renderTo: HTMLEle
 // link is read as running from parent to child. A node reached by several links keeps the first as its parent, so the
 // layout is always a tree, while every link is still drawn.
 function constructRows(data: NetworkDiagramData): { links: [number, number][]; rows: DiagramRow[] } {
-    const rows: DiagramRow[] = data.nodes.map((node, index) => ({ childIndexes: [], depth: 0, index, leafCount: 1, node, position: [0, 0, 0] }));
+    const rows: DiagramRow[] = data.nodes.map((node, index) => ({ childIndexes: [], depth: 0, index, arcNeed: 0, node, position: [0, 0, 0] }));
     const indexById = new Map(rows.map((row) => [row.node.id, row.index]));
     const links: [number, number][] = [];
     const targetIndexesBySourceIndex = new Map<number, number[]>();
@@ -188,30 +189,43 @@ function constructRows(data: NetworkDiagramData): { links: [number, number][]; r
 
     // A single top sits in the middle. Several share the first ring, as if below a top that is not drawn.
     const topDepth = rootIndexes.length === 1 ? 0 : 1;
-    for (const rootIndex of rootIndexes) countLeaves(rows, rootIndex);
-    placeSiblings(rows, rootIndexes, topDepth, 0, Math.PI * 2);
+    let totalArcNeed = 0;
+    for (const rootIndex of rootIndexes) totalArcNeed += measureArcNeed(rows, rootIndex, topDepth);
+
+    // The rings are as tight as the default gap unless the nodes would not all fit round them. Then every ring grows
+    // by the same factor, until the fullest one has just enough room.
+    const ringGap = Math.max(MINIMUM_RING_GAP, totalArcNeed / (Math.PI * 2));
+    placeSiblings(rows, rootIndexes, topDepth, 0, Math.PI * 2, ringGap);
     return { links, rows };
 }
 
-function countLeaves(rows: DiagramRow[], index: number): number {
+// A node needs room for itself on its own ring, and room for everything below it on their rings, whichever is more.
+// The angle a width takes up shrinks as its ring widens, so the need is measured on a ring gap of 1 and scales with
+// whatever gap is chosen. The node in the middle is on no ring, so it needs only what its children need.
+function measureArcNeed(rows: DiagramRow[], index: number, depth: number): number {
     const row = rowAt(rows, index);
-    if (row.childIndexes.length > 0) row.leafCount = row.childIndexes.reduce((count, childIndex) => count + countLeaves(rows, childIndex), 0);
-    return row.leafCount;
+    const ownArcNeed = depth === 0 ? 0 : (getLevelStyle(row.node).radius * 2 + NODE_GAP) / depth;
+    let childArcNeed = 0;
+    for (const childIndex of row.childIndexes) childArcNeed += measureArcNeed(rows, childIndex, depth + 1);
+    row.arcNeed = Math.max(ownArcNeed, childArcNeed);
+    return row.arcNeed;
 }
 
-// Shares an arc of the ring among siblings by how many leaves each has below it, so a node with many descendants gets
-// the room they need. Each node sits in the middle of its share, and its children divide that share on the next ring.
-function placeSiblings(rows: DiagramRow[], indexes: number[], depth: number, fromAngle: number, toAngle: number): void {
-    const totalLeafCount = indexes.reduce((count, index) => count + rowAt(rows, index).leafCount, 0);
+// Shares an arc of the ring among siblings by the room each needs, so no node is squeezed against its neighbour
+// however many descendants another one has. Each node sits in the middle of its share, and its children divide that
+// share on the next ring.
+function placeSiblings(rows: DiagramRow[], indexes: number[], depth: number, fromAngle: number, toAngle: number, ringGap: number): void {
+    let totalArcNeed = 0;
+    for (const index of indexes) totalArcNeed += rowAt(rows, index).arcNeed;
     let angle = fromAngle;
     for (const index of indexes) {
         const row = rowAt(rows, index);
-        const share = ((toAngle - fromAngle) * row.leafCount) / totalLeafCount;
+        const share = totalArcNeed === 0 ? toAngle - fromAngle : ((toAngle - fromAngle) * row.arcNeed) / totalArcNeed; // Only the node in the middle needs no room, and it has the ring to itself.
         const middleAngle = angle + share / 2;
-        const radius = depth * RING_GAP;
+        const radius = depth * ringGap;
         row.depth = depth;
         row.position = [Math.cos(middleAngle) * radius, -depth * TIER_GAP, Math.sin(middleAngle) * radius];
-        placeSiblings(rows, row.childIndexes, depth + 1, angle, angle + share);
+        placeSiblings(rows, row.childIndexes, depth + 1, angle, angle + share, ringGap);
         angle += share;
     }
 }
