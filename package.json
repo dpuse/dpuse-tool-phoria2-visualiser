@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/dpuse-tool-phoria2-visualiser",
-    "version": "1.0.12",
+    "version": "1.0.13",
     "private": false,
     "description": "A TypeScript wrapper for phoria2 that implements the Data Positioning chart-rendering interface, providing a 3D network topology renderer.",
     "license": "MIT",
@@ -78,6 +78,6 @@
         "vite": "^8.4.0",
         "vite-plugin-dts": "^5.1.2",
         "vitest": "^5.1.2",
-        "wrangler": "^4.169.0"
+        "wrangler": "^4.171.0"
     }
 }
