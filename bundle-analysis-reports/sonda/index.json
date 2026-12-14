@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.14.0",
-    "generatedAt": "2026-11-28T12:03:18.711Z",
+    "generatedAt": "2026-12-14T16:47:05.872Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -31,40 +31,50 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 2673,
-      "gzip": 1004,
+      "uncompressed": 629,
+      "gzip": 126,
       "brotli": 0,
-      "parent": "dist/bloom-d0OZ0Jt0.js"
+      "parent": "dist/atlas-DbdjAQVd.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 1188,
-      "gzip": 453,
+      "uncompressed": 2672,
+      "gzip": 1007,
       "brotli": 0,
-      "parent": "dist/caustics-CQXbdwTj.js"
+      "parent": "dist/bloom-BhE1iMJQ.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 49355,
-      "gzip": 10145,
+      "uncompressed": 1224,
+      "gzip": 459,
       "brotli": 0,
-      "parent": "dist/core-Di1yrtBq.js"
+      "parent": "dist/caustics-CmE9EQ3D.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 908,
-      "gzip": 158,
+      "uncompressed": 55118,
+      "gzip": 11107,
       "brotli": 0,
-      "parent": "dist/debug-BPSRoNDA.js"
+      "parent": "dist/core-DsrshHZJ.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 886,
+      "gzip": 160,
+      "brotli": 0,
+      "parent": "dist/debug-BG6YHQk7.js"
     },
     {
       "kind": "chunk",
@@ -72,19 +82,19 @@
       "type": "other",
       "format": "other",
       "uncompressed": 421,
-      "gzip": 139,
+      "gzip": 140,
       "brotli": 0,
-      "parent": "dist/effects-DAXP5cq_.js"
+      "parent": "dist/effects-BV-jFuPU.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 310,
-      "gzip": 139,
+      "uncompressed": 321,
+      "gzip": 141,
       "brotli": 0,
-      "parent": "dist/explain-DqxVWwAp.js"
+      "parent": "dist/explain-LlFks3mS.js"
     },
     {
       "kind": "chunk",
@@ -101,10 +111,10 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 583,
+      "uncompressed": 584,
       "gzip": 152,
       "brotli": 0,
-      "parent": "dist/keyboard-CMvCtpsN.js"
+      "parent": "dist/keyboard-BqeghHuC.js"
     },
     {
       "kind": "chunk",
@@ -114,17 +124,47 @@
       "uncompressed": 229,
       "gzip": 136,
       "brotli": 0,
-      "parent": "dist/ktx2-CZQUnP9t.js"
+      "parent": "dist/ktx2-C0x_WS7r.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 828,
-      "gzip": 137,
+      "uncompressed": 403,
+      "gzip": 95,
       "brotli": 0,
-      "parent": "dist/labels-bZxovu-Q.js"
+      "parent": "dist/labelLayout-uWSHqZ4F.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 829,
+      "gzip": 175,
+      "brotli": 0,
+      "parent": "dist/labels-BNZ6kD1a.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 1211,
+      "gzip": 298,
+      "brotli": 0,
+      "parent": "dist/labels2-alQRe-KG.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 153,
+      "gzip": 80,
+      "brotli": 0,
+      "parent": "dist/layout-CmXF2F0Q.js"
     },
     {
       "kind": "chunk",
@@ -132,29 +172,29 @@
       "type": "other",
       "format": "other",
       "uncompressed": 2100,
-      "gzip": 918,
+      "gzip": 921,
       "brotli": 0,
-      "parent": "dist/ltc-JOFTm_OK.js"
+      "parent": "dist/ltc-CKY5G0co.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 433,
+      "uncompressed": 432,
       "gzip": 139,
       "brotli": 0,
-      "parent": "dist/networkDiagram-ESme7czJ.js"
+      "parent": "dist/networkDiagram-B4EgwvSq.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 700,
+      "uncompressed": 699,
       "gzip": 151,
       "brotli": 0,
-      "parent": "dist/networkTopology-BNj-GZGC.js"
+      "parent": "dist/networkTopology-CzKvc1TV.js"
     },
     {
       "kind": "chunk",
@@ -174,78 +214,116 @@
       "uncompressed": 86,
       "gzip": 101,
       "brotli": 0,
-      "parent": "dist/parts-materials-B5Cwa7iL.js"
+      "parent": "dist/parts-materials-CqqnWu9-.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 6174,
-      "gzip": 1825,
+      "uncompressed": 6333,
+      "gzip": 1857,
       "brotli": 0,
-      "parent": "dist/passes-CyjNOzCK.js"
+      "parent": "dist/passes-BpRaZRYZ.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 1391,
-      "gzip": 593,
+      "uncompressed": 1492,
+      "gzip": 626,
       "brotli": 0,
-      "parent": "dist/picking-N0piwlTQ.js"
+      "parent": "dist/picking-CUTro4po.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 144,
-      "gzip": 116,
+      "uncompressed": 202,
+      "gzip": 148,
       "brotli": 0,
-      "parent": "dist/snapshot-ymCrOQGz.js"
+      "parent": "dist/snapshot-BxVhw5z1.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 200,
-      "gzip": 127,
+      "uncompressed": 5496,
+      "gzip": 2009,
       "brotli": 0,
-      "parent": "dist/tooltip-CuTc6TpA.js"
+      "parent": "dist/splat-gpu-2Bxuo3oy.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 1177,
+      "gzip": 509,
+      "brotli": 0,
+      "parent": "dist/text-BcHoFmHW.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 206,
+      "gzip": 130,
+      "brotli": 0,
+      "parent": "dist/tooltip-BmHzJIaT.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 540,
+      "gzip": 219,
+      "brotli": 0,
+      "parent": "dist/world-2as_TDLy.js"
     },
     {
       "kind": "asset",
-      "name": "dist/bloom-d0OZ0Jt0.js",
+      "name": "dist/atlas-DbdjAQVd.js",
       "type": "script",
-      "uncompressed": 5232,
-      "gzip": 1952,
+      "uncompressed": 7018,
+      "gzip": 2657,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/caustics-CQXbdwTj.js",
+      "name": "dist/bloom-BhE1iMJQ.js",
       "type": "script",
-      "uncompressed": 13670,
-      "gzip": 4457,
+      "uncompressed": 5285,
+      "gzip": 1959,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/core-Di1yrtBq.js",
+      "name": "dist/caustics-CmE9EQ3D.js",
       "type": "script",
-      "uncompressed": 320242,
-      "gzip": 95336,
+      "uncompressed": 13835,
+      "gzip": 4554,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/debug-BPSRoNDA.js",
+      "name": "dist/core-DsrshHZJ.js",
       "type": "script",
-      "uncompressed": 8613,
-      "gzip": 3171,
+      "uncompressed": 369689,
+      "gzip": 109697,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/debug-BG6YHQk7.js",
+      "type": "script",
+      "uncompressed": 8570,
+      "gzip": 3139,
       "brotli": 0
     },
     {
@@ -258,18 +336,18 @@
     },
     {
       "kind": "asset",
-      "name": "dist/effects-DAXP5cq_.js",
+      "name": "dist/effects-BV-jFuPU.js",
       "type": "script",
-      "uncompressed": 11995,
-      "gzip": 4079,
+      "uncompressed": 12021,
+      "gzip": 4044,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/explain-DqxVWwAp.js",
+      "name": "dist/explain-LlFks3mS.js",
       "type": "script",
-      "uncompressed": 10313,
-      "gzip": 4252,
+      "uncompressed": 11012,
+      "gzip": 4558,
       "brotli": 0
     },
     {
@@ -282,50 +360,74 @@
     },
     {
       "kind": "asset",
-      "name": "dist/keyboard-CMvCtpsN.js",
+      "name": "dist/keyboard-BqeghHuC.js",
       "type": "script",
-      "uncompressed": 7143,
-      "gzip": 2723,
+      "uncompressed": 7144,
+      "gzip": 2703,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/ktx2-CZQUnP9t.js",
+      "name": "dist/ktx2-C0x_WS7r.js",
       "type": "script",
       "uncompressed": 2002,
-      "gzip": 992,
+      "gzip": 993,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/labels-bZxovu-Q.js",
+      "name": "dist/labelLayout-uWSHqZ4F.js",
       "type": "script",
-      "uncompressed": 12112,
-      "gzip": 4375,
+      "uncompressed": 5673,
+      "gzip": 2138,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/ltc-JOFTm_OK.js",
+      "name": "dist/labels-BNZ6kD1a.js",
       "type": "script",
-      "uncompressed": 70099,
-      "gzip": 48917,
+      "uncompressed": 10638,
+      "gzip": 3904,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/networkDiagram-ESme7czJ.js",
+      "name": "dist/labels2-alQRe-KG.js",
       "type": "script",
-      "uncompressed": 4247,
-      "gzip": 1902,
+      "uncompressed": 10198,
+      "gzip": 3977,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/networkTopology-BNj-GZGC.js",
+      "name": "dist/layout-CmXF2F0Q.js",
       "type": "script",
-      "uncompressed": 7439,
-      "gzip": 2911,
+      "uncompressed": 1462,
+      "gzip": 725,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/ltc-CKY5G0co.js",
+      "type": "script",
+      "uncompressed": 70104,
+      "gzip": 48928,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/networkDiagram-B4EgwvSq.js",
+      "type": "script",
+      "uncompressed": 4246,
+      "gzip": 1903,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/networkTopology-CzKvc1TV.js",
+      "type": "script",
+      "uncompressed": 7438,
+      "gzip": 2909,
       "brotli": 0
     },
     {
@@ -338,145 +440,186 @@
     },
     {
       "kind": "asset",
-      "name": "dist/parts-materials-B5Cwa7iL.js",
+      "name": "dist/parts-materials-CqqnWu9-.js",
       "type": "script",
-      "uncompressed": 5922,
-      "gzip": 2269,
+      "uncompressed": 6854,
+      "gzip": 2580,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/passes-CyjNOzCK.js",
+      "name": "dist/passes-BpRaZRYZ.js",
       "type": "script",
-      "uncompressed": 39477,
-      "gzip": 14636,
+      "uncompressed": 41299,
+      "gzip": 15207,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/picking-N0piwlTQ.js",
+      "name": "dist/picking-CUTro4po.js",
       "type": "script",
-      "uncompressed": 7095,
-      "gzip": 3011,
+      "uncompressed": 7511,
+      "gzip": 3164,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/snapshot-ymCrOQGz.js",
+      "name": "dist/snapshot-BxVhw5z1.js",
       "type": "script",
-      "uncompressed": 2254,
-      "gzip": 1081,
+      "uncompressed": 3315,
+      "gzip": 1522,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/tooltip-CuTc6TpA.js",
+      "name": "dist/splat-gpu-2Bxuo3oy.js",
       "type": "script",
-      "uncompressed": 2703,
-      "gzip": 1230,
+      "uncompressed": 16356,
+      "gzip": 6070,
       "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/text-BcHoFmHW.js",
+      "type": "script",
+      "uncompressed": 8107,
+      "gzip": 2774,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/tooltip-BmHzJIaT.js",
+      "type": "script",
+      "uncompressed": 2709,
+      "gzip": 1233,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/world-2as_TDLy.js",
+      "type": "script",
+      "uncompressed": 3723,
+      "gzip": 1824,
+      "brotli": 0
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/phoria2/dist/atlas.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 7063
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/phoria2/dist/atlas.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 6389,
+      "gzip": 2531,
+      "brotli": 0,
+      "parent": "dist/atlas-DbdjAQVd.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/phoria2/dist/bloom.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5240
+      "uncompressed": 5295
     },
     {
       "kind": "chunk",
       "name": "node_modules/phoria2/dist/bloom.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2559,
-      "gzip": 948,
+      "uncompressed": 2613,
+      "gzip": 952,
       "brotli": 0,
-      "parent": "dist/bloom-d0OZ0Jt0.js"
+      "parent": "dist/bloom-BhE1iMJQ.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/phoria2/dist/caustics.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 13687
+      "uncompressed": 13849
     },
     {
       "kind": "chunk",
       "name": "node_modules/phoria2/dist/caustics.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 12482,
-      "gzip": 4004,
+      "uncompressed": 12611,
+      "gzip": 4095,
       "brotli": 0,
-      "parent": "dist/caustics-CQXbdwTj.js"
+      "parent": "dist/caustics-CmE9EQ3D.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/phoria2/dist/core.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 361750
+      "uncompressed": 420749
     },
     {
       "kind": "chunk",
       "name": "node_modules/phoria2/dist/core.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 270887,
-      "gzip": 85191,
+      "uncompressed": 314571,
+      "gzip": 98590,
       "brotli": 0,
-      "parent": "dist/core-Di1yrtBq.js"
+      "parent": "dist/core-DsrshHZJ.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/phoria2/dist/debug.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 8622
+      "uncompressed": 8580
     },
     {
       "kind": "chunk",
       "name": "node_modules/phoria2/dist/debug.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 7705,
-      "gzip": 3013,
+      "uncompressed": 7684,
+      "gzip": 2979,
       "brotli": 0,
-      "parent": "dist/debug-BPSRoNDA.js"
+      "parent": "dist/debug-BG6YHQk7.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/phoria2/dist/effects.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 12008
+      "uncompressed": 12033
     },
     {
       "kind": "chunk",
       "name": "node_modules/phoria2/dist/effects.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 11574,
-      "gzip": 3940,
+      "uncompressed": 11600,
+      "gzip": 3904,
       "brotli": 0,
-      "parent": "dist/effects-DAXP5cq_.js"
+      "parent": "dist/effects-BV-jFuPU.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/phoria2/dist/explain.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 10321
+      "uncompressed": 11020
     },
     {
       "kind": "chunk",
       "name": "node_modules/phoria2/dist/explain.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 10003,
-      "gzip": 4113,
+      "uncompressed": 10691,
+      "gzip": 4417,
       "brotli": 0,
-      "parent": "dist/explain-DqxVWwAp.js"
+      "parent": "dist/explain-LlFks3mS.js"
     },
     {
       "kind": "filesystem",
@@ -508,9 +651,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 6560,
-      "gzip": 2571,
+      "gzip": 2551,
       "brotli": 0,
-      "parent": "dist/keyboard-CMvCtpsN.js"
+      "parent": "dist/keyboard-BqeghHuC.js"
     },
     {
       "kind": "filesystem",
@@ -525,43 +668,94 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1773,
-      "gzip": 856,
+      "gzip": 857,
       "brotli": 0,
-      "parent": "dist/ktx2-CZQUnP9t.js"
+      "parent": "dist/ktx2-C0x_WS7r.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/phoria2/dist/labelLayout.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 5738
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/phoria2/dist/labelLayout.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 5270,
+      "gzip": 2043,
+      "brotli": 0,
+      "parent": "dist/labelLayout-uWSHqZ4F.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/phoria2/dist/labels.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 11995
+      "uncompressed": 10499
     },
     {
       "kind": "chunk",
       "name": "node_modules/phoria2/dist/labels.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 11103,
-      "gzip": 4072,
+      "uncompressed": 9634,
+      "gzip": 3568,
       "brotli": 0,
-      "parent": "dist/labels-bZxovu-Q.js"
+      "parent": "dist/labels-BNZ6kD1a.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/phoria2/dist/labels2.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 10172
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/phoria2/dist/labels2.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 8987,
+      "gzip": 3679,
+      "brotli": 0,
+      "parent": "dist/labels2-alQRe-KG.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/phoria2/dist/layout.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 1483
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/phoria2/dist/layout.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 1309,
+      "gzip": 645,
+      "brotli": 0,
+      "parent": "dist/layout-CmXF2F0Q.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/phoria2/dist/ltc.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 70131
+      "uncompressed": 70137
     },
     {
       "kind": "chunk",
       "name": "node_modules/phoria2/dist/ltc.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 67999,
-      "gzip": 47999,
+      "uncompressed": 68004,
+      "gzip": 48007,
       "brotli": 0,
-      "parent": "dist/ltc-JOFTm_OK.js"
+      "parent": "dist/ltc-CKY5G0co.js"
     },
     {
       "kind": "filesystem",
@@ -585,58 +779,58 @@
       "name": "node_modules/phoria2/dist/parts-materials.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5950
+      "uncompressed": 6882
     },
     {
       "kind": "chunk",
       "name": "node_modules/phoria2/dist/parts-materials.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5836,
-      "gzip": 2168,
+      "uncompressed": 6768,
+      "gzip": 2479,
       "brotli": 0,
-      "parent": "dist/parts-materials-B5Cwa7iL.js"
+      "parent": "dist/parts-materials-CqqnWu9-.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/phoria2/dist/passes.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 39541
+      "uncompressed": 41355
     },
     {
       "kind": "chunk",
       "name": "node_modules/phoria2/dist/passes.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 33303,
-      "gzip": 12811,
+      "uncompressed": 34966,
+      "gzip": 13350,
       "brotli": 0,
-      "parent": "dist/passes-CyjNOzCK.js"
+      "parent": "dist/passes-BpRaZRYZ.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/phoria2/dist/phoria2.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1009
+      "uncompressed": 1022
     },
     {
       "kind": "filesystem",
       "name": "node_modules/phoria2/dist/picking.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 7113
+      "uncompressed": 7530
     },
     {
       "kind": "chunk",
       "name": "node_modules/phoria2/dist/picking.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5704,
-      "gzip": 2418,
+      "uncompressed": 6019,
+      "gzip": 2538,
       "brotli": 0,
-      "parent": "dist/picking-N0piwlTQ.js"
+      "parent": "dist/picking-CUTro4po.js"
     },
     {
       "kind": "filesystem",
@@ -650,27 +844,61 @@
       "name": "node_modules/phoria2/dist/rolldown-runtime.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 181,
-      "gzip": 166,
+      "uncompressed": 175,
+      "gzip": 161,
       "brotli": 0,
-      "parent": "dist/labels-bZxovu-Q.js"
+      "parent": "dist/labels-BNZ6kD1a.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/phoria2/dist/snapshot.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2260
+      "uncompressed": 3334
     },
     {
       "kind": "chunk",
       "name": "node_modules/phoria2/dist/snapshot.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2110,
-      "gzip": 965,
+      "uncompressed": 3113,
+      "gzip": 1374,
       "brotli": 0,
-      "parent": "dist/snapshot-ymCrOQGz.js"
+      "parent": "dist/snapshot-BxVhw5z1.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/phoria2/dist/splat-gpu.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 16379
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/phoria2/dist/splat-gpu.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 10860,
+      "gzip": 4061,
+      "brotli": 0,
+      "parent": "dist/splat-gpu-2Bxuo3oy.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/phoria2/dist/text.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 8124
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/phoria2/dist/text.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 6930,
+      "gzip": 2265,
+      "brotli": 0,
+      "parent": "dist/text-BcHoFmHW.js"
     },
     {
       "kind": "filesystem",
@@ -687,7 +915,24 @@
       "uncompressed": 2503,
       "gzip": 1103,
       "brotli": 0,
-      "parent": "dist/tooltip-CuTc6TpA.js"
+      "parent": "dist/tooltip-BmHzJIaT.js"
+    },
+    {
+      "kind": "filesystem",
+      "name": "node_modules/phoria2/dist/world.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 3724
+    },
+    {
+      "kind": "chunk",
+      "name": "node_modules/phoria2/dist/world.js",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 3183,
+      "gzip": 1605,
+      "brotli": 0,
+      "parent": "dist/world-2as_TDLy.js"
     },
     {
       "kind": "filesystem",
@@ -719,9 +964,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3814,
-      "gzip": 1763,
+      "gzip": 1764,
       "brotli": 0,
-      "parent": "dist/networkDiagram-ESme7czJ.js"
+      "parent": "dist/networkDiagram-B4EgwvSq.js"
     },
     {
       "kind": "filesystem",
@@ -736,9 +981,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 6739,
-      "gzip": 2760,
+      "gzip": 2758,
       "brotli": 0,
-      "parent": "dist/networkTopology-BNj-GZGC.js"
+      "parent": "dist/networkTopology-CzKvc1TV.js"
     }
   ],
   "connections": [
@@ -817,7 +1062,31 @@
     {
       "kind": "dynamic-import",
       "source": "node_modules/phoria2/dist/core.js",
+      "target": "node_modules/phoria2/dist/text.js",
+      "original": null
+    },
+    {
+      "kind": "dynamic-import",
+      "source": "node_modules/phoria2/dist/core.js",
+      "target": "node_modules/phoria2/dist/splat-gpu.js",
+      "original": null
+    },
+    {
+      "kind": "dynamic-import",
+      "source": "node_modules/phoria2/dist/core.js",
       "target": "node_modules/phoria2/dist/labels.js",
+      "original": null
+    },
+    {
+      "kind": "dynamic-import",
+      "source": "node_modules/phoria2/dist/core.js",
+      "target": "node_modules/phoria2/dist/labels2.js",
+      "original": null
+    },
+    {
+      "kind": "dynamic-import",
+      "source": "node_modules/phoria2/dist/core.js",
+      "target": "node_modules/phoria2/dist/world.js",
       "original": null
     },
     {
@@ -851,6 +1120,12 @@
       "original": null
     },
     {
+      "kind": "dynamic-import",
+      "source": "node_modules/phoria2/dist/core.js",
+      "target": "node_modules/phoria2/dist/atlas.js",
+      "original": null
+    },
+    {
       "kind": "entrypoint",
       "source": "dist/dpuse-tool-phoria2-visualiser.es.js",
       "target": "src/index.ts",
@@ -858,31 +1133,37 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/bloom-d0OZ0Jt0.js",
+      "source": "dist/atlas-DbdjAQVd.js",
+      "target": "node_modules/phoria2/dist/atlas.js",
+      "original": null
+    },
+    {
+      "kind": "entrypoint",
+      "source": "dist/bloom-BhE1iMJQ.js",
       "target": "node_modules/phoria2/dist/bloom.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/caustics-CQXbdwTj.js",
+      "source": "dist/caustics-CmE9EQ3D.js",
       "target": "node_modules/phoria2/dist/caustics.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/debug-BPSRoNDA.js",
+      "source": "dist/debug-BG6YHQk7.js",
       "target": "node_modules/phoria2/dist/debug.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/effects-DAXP5cq_.js",
+      "source": "dist/effects-BV-jFuPU.js",
       "target": "node_modules/phoria2/dist/effects.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/explain-DqxVWwAp.js",
+      "source": "dist/explain-LlFks3mS.js",
       "target": "node_modules/phoria2/dist/explain.js",
       "original": null
     },
@@ -894,37 +1175,43 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/keyboard-CMvCtpsN.js",
+      "source": "dist/keyboard-BqeghHuC.js",
       "target": "node_modules/phoria2/dist/keyboard.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/ktx2-CZQUnP9t.js",
+      "source": "dist/ktx2-C0x_WS7r.js",
       "target": "node_modules/phoria2/dist/ktx2.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/labels-bZxovu-Q.js",
+      "source": "dist/labels-BNZ6kD1a.js",
       "target": "node_modules/phoria2/dist/labels.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/ltc-JOFTm_OK.js",
+      "source": "dist/labels2-alQRe-KG.js",
+      "target": "node_modules/phoria2/dist/labels2.js",
+      "original": null
+    },
+    {
+      "kind": "entrypoint",
+      "source": "dist/ltc-CKY5G0co.js",
       "target": "node_modules/phoria2/dist/ltc.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/networkDiagram-ESme7czJ.js",
+      "source": "dist/networkDiagram-B4EgwvSq.js",
       "target": "src/networkDiagram.ts",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/networkTopology-BNj-GZGC.js",
+      "source": "dist/networkTopology-CzKvc1TV.js",
       "target": "src/networkTopology.ts",
       "original": null
     },
@@ -936,32 +1223,50 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/parts-materials-B5Cwa7iL.js",
+      "source": "dist/parts-materials-CqqnWu9-.js",
       "target": "node_modules/phoria2/dist/parts-materials.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/passes-CyjNOzCK.js",
+      "source": "dist/passes-BpRaZRYZ.js",
       "target": "node_modules/phoria2/dist/passes.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/picking-N0piwlTQ.js",
+      "source": "dist/picking-CUTro4po.js",
       "target": "node_modules/phoria2/dist/picking.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/snapshot-ymCrOQGz.js",
+      "source": "dist/snapshot-BxVhw5z1.js",
       "target": "node_modules/phoria2/dist/snapshot.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/tooltip-CuTc6TpA.js",
+      "source": "dist/splat-gpu-2Bxuo3oy.js",
+      "target": "node_modules/phoria2/dist/splat-gpu.js",
+      "original": null
+    },
+    {
+      "kind": "entrypoint",
+      "source": "dist/text-BcHoFmHW.js",
+      "target": "node_modules/phoria2/dist/text.js",
+      "original": null
+    },
+    {
+      "kind": "entrypoint",
+      "source": "dist/tooltip-BmHzJIaT.js",
       "target": "node_modules/phoria2/dist/tooltip.js",
+      "original": null
+    },
+    {
+      "kind": "entrypoint",
+      "source": "dist/world-2as_TDLy.js",
+      "target": "node_modules/phoria2/dist/world.js",
       "original": null
     }
   ],
