@@ -3,9 +3,12 @@
 // ── External Dependencies & Registrations
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
+// ── DPUse Framework
+import type { NetworkTopologyData } from '@dpuse/dpuse-shared';
+
 // ── Local
+import { Tool as Phoria2Tool } from '@/index';
 import { renderNetworkTopology } from '@/networkTopology';
-import { type NetworkTopologyData, Tool as Phoria2Tool } from '@/index';
 
 // ── Mocks ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 

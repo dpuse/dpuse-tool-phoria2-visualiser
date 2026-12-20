@@ -1,19 +1,12 @@
 // ── DPUse Framework
-import type { PresentationView } from '@dpuse/dpuse-shared';
-
-// ── Local Framework
-import type { NetworkDiagramData, NetworkDiagramOptions } from '@/networkDiagram';
-import type { NetworkTopologyData, NetworkTopologyOptions } from '@/networkTopology';
+import type { NetworkDiagramData, NetworkDiagramOptions, NetworkDiagramVisualiserInterface, NetworkTopologyData } from '@dpuse/dpuse-shared';
+import type { NetworkTopologyOptions, NetworkTopologyVisualiserInterface, VisualiserView } from '@dpuse/dpuse-shared';
 
 // ── Types ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-export type { NetworkDiagramData, NetworkDiagramLink, NetworkDiagramNode, NetworkDiagramOptions } from '@/networkDiagram';
-export type { NetworkTopologyData, NetworkTopologyLink, NetworkTopologyNode, NetworkTopologyNodeTypeId, NetworkTopologyOptions, NetworkTopologyPosition, NetworkTopologyStatusId } from '@/networkTopology';
-
 // Each view holds a WebGL context until 'destroy' is called, and browsers allow only about 16 per page.
-export interface Phoria2View extends PresentationView {
+export interface Phoria2View extends VisualiserView {
     canvas: HTMLCanvasElement;
-    destroy: () => void;
 }
 
 // ── Constants ────────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -22,7 +15,7 @@ const PHORIA2_ID = 'phoria2';
 
 // ── Tools ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-export class Tool {
+export class Tool implements NetworkDiagramVisualiserInterface, NetworkTopologyVisualiserInterface {
     // Actions - Render network diagram.
     async renderNetworkDiagram(data: NetworkDiagramData, renderTo: HTMLElement, options?: NetworkDiagramOptions, callback?: () => void): Promise<Phoria2View> {
         const { renderNetworkDiagram } = await import('@/networkDiagram');

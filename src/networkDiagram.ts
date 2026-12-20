@@ -1,28 +1,10 @@
 // ── External Dependencies & Registrations
 import { Geometry, type Hit, icosphere, InstancedMesh, Lines, View } from 'phoria2';
 
+// ── DPUse Framework
+import type { NetworkDiagramData, NetworkDiagramNode, NetworkDiagramOptions } from '@dpuse/dpuse-shared';
+
 // ── Types ────────────────────────────────────────────────────────────────────────────────────────────────────────────
-
-// The data and options match the d3 visualiser's network diagram, so one caller can draw the same network with either.
-export interface NetworkDiagramData {
-    links: NetworkDiagramLink[];
-    nodes: NetworkDiagramNode[];
-}
-
-export interface NetworkDiagramNode {
-    id: string;
-    label?: string; // Shown below the node. Without one, the id is shown.
-    level?: number; // The node's depth in a hierarchy, from 0 at the top. Sets its size and colour. Without one, 1.
-}
-
-export interface NetworkDiagramLink {
-    source: string;
-    target: string;
-}
-
-export interface NetworkDiagramOptions {
-    onNodeClick?: (node: NetworkDiagramNode) => void; // Also called when Enter or Space is pressed on a node reached with the arrow keys.
-}
 
 export interface NetworkDiagramHandle {
     canvas: HTMLCanvasElement;

@@ -1,38 +1,11 @@
 // ── External Dependencies & Registrations
 import { box, Geometry, type Hit, icosphere, InstancedMesh, Lines, Points, View } from 'phoria2';
 
+// ── DPUse Framework
+import type { NetworkTopologyData, NetworkTopologyNode, NetworkTopologyNodeTypeId } from '@dpuse/dpuse-shared';
+import type { NetworkTopologyOptions, NetworkTopologyPosition, NetworkTopologyStatusId } from '@dpuse/dpuse-shared';
+
 // ── Types ────────────────────────────────────────────────────────────────────────────────────────────────────────────
-
-export interface NetworkTopologyData {
-    links: NetworkTopologyLink[];
-    nodes: NetworkTopologyNode[];
-}
-
-export interface NetworkTopologyNode {
-    address: string;
-    id: string;
-    label: string;
-    load: number; // Percentage, 0 to 100.
-    position: NetworkTopologyPosition;
-    statusId: NetworkTopologyStatusId;
-    typeId: NetworkTopologyNodeTypeId;
-}
-
-export type NetworkTopologyPosition = [number, number, number];
-
-export type NetworkTopologyStatusId = 'degraded' | 'down' | 'healthy';
-
-export type NetworkTopologyNodeTypeId = 'database' | 'router' | 'server' | 'switch';
-
-export interface NetworkTopologyLink {
-    source: string;
-    target: string;
-}
-
-export interface NetworkTopologyOptions {
-    labelsShowOnlyProblems?: boolean;
-    trafficIsShown?: boolean;
-}
 
 export interface NetworkTopologyHandle {
     canvas: HTMLCanvasElement;
