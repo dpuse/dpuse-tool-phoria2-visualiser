@@ -69,13 +69,13 @@ License data is updated each time `npm run document` is run, using [CycloneDX](h
 
 | Dependency                                       | Version | License(s) | Document                                                                                                                  |
 | :----------------------------------------------- | :-----: | :--------- | :------------------------------------------------------------------------------------------------------------------------ |
-| [phoria2](https://github.com/kevinroast/phoria2) | 1.16.0  | MIT        | [LICENSE](https://github.com/dpuse/dpuse-tool-phoria2-visualiser/blob/main/licenses/downloads/phoria2@1.16.0-LICENSE.txt) |
+| [phoria2](https://github.com/kevinroast/phoria2) | 1.17.0  | MIT        | [LICENSE](https://github.com/dpuse/dpuse-tool-phoria2-visualiser/blob/main/licenses/downloads/phoria2@1.17.0-LICENSE.txt) |
 
 ### Dependency Tree
 
 The dependency tree below shows how each package in the table above is reached — direct and transitive — along with its installed version, release date, and update status. A package that does not ship itself, such as one whose parts are bundled separately, is left out and what ships beneath it is shown in its place. Packages flagged ❗ have a newer version available; ⚠️ indicates a package that hasn't been updated in the last 6 months or longer. Neither flag necessarily indicates a problem: we let new releases stabilise before upgrading, and some packages are mature and stable (have limited or no dependencies), so they require no active development.
 
-- **[phoria2](https://github.com/kevinroast/phoria2)** 1.16.0 — this month: 2026-12-13
+- **[phoria2](https://github.com/kevinroast/phoria2)** 1.17.0 — this month: 2026-12-23
 
 <!-- DEPENDENCY_LICENSES_END -->
 
@@ -89,86 +89,86 @@ _Note: Sonda's Vite reports currently exclude CSS files, since Vite does not gen
 
 | Chunk/Module/File                                           | Composition                                                                                     |
 | :---------------------------------------------------------- | :---------------------------------------------------------------------------------------------- |
-| **All 27 files**                                            | 631.4&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;230.8&nbsp;kB                                               |
-| **dist/core-DSODUhE5.js**                                   | 360.7&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;107.0&nbsp;kB&nbsp;·&nbsp;57.1%&nbsp;of&nbsp;the&nbsp;build |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/core.js              | `█████████████████░░░`&nbsp;84.6%&nbsp;·&nbsp;305.1&nbsp;kB                                     |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `███░░░░░░░░░░░░░░░░░`&nbsp;15.4%&nbsp;·&nbsp;55.6&nbsp;kB                                      |
-| **dist/ltc-D8zVXjko.js**                                    | 68.5&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;47.8&nbsp;kB&nbsp;·&nbsp;10.8%&nbsp;of&nbsp;the&nbsp;build   |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/ltc.js               | `███████████████████░`&nbsp;97.0%&nbsp;·&nbsp;66.4&nbsp;kB                                      |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `█░░░░░░░░░░░░░░░░░░░`&nbsp;3.0%&nbsp;·&nbsp;2.1&nbsp;kB                                        |
-| **dist/passes-Biv7MInj.js**                                 | 40.3&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;14.9&nbsp;kB&nbsp;·&nbsp;6.4%&nbsp;of&nbsp;the&nbsp;build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/passes.js            | `█████████████████░░░`&nbsp;84.7%&nbsp;·&nbsp;34.1&nbsp;kB                                      |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `███░░░░░░░░░░░░░░░░░`&nbsp;15.3%&nbsp;·&nbsp;6.2&nbsp;kB                                       |
-| **dist/splat-gpu-C2WOwtWi.js**                              | 16.0&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;5.9&nbsp;kB&nbsp;·&nbsp;2.5%&nbsp;of&nbsp;the&nbsp;build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/splat-gpu.js         | `█████████████░░░░░░░`&nbsp;66.4%&nbsp;·&nbsp;10.6&nbsp;kB                                      |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `███████░░░░░░░░░░░░░`&nbsp;33.6%&nbsp;·&nbsp;5.4&nbsp;kB                                       |
-| **dist/caustics-BiKHElti.js**                               | 13.5&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;4.4&nbsp;kB&nbsp;·&nbsp;2.1%&nbsp;of&nbsp;the&nbsp;build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/caustics.js          | `██████████████████░░`&nbsp;91.1%&nbsp;·&nbsp;12.3&nbsp;kB                                      |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;8.9%&nbsp;·&nbsp;1.2&nbsp;kB                                        |
-| **dist/effects-CTdov68P.js**                                | 11.7&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.9&nbsp;kB&nbsp;·&nbsp;1.8%&nbsp;of&nbsp;the&nbsp;build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/effects.js           | `███████████████████░`&nbsp;96.8%&nbsp;·&nbsp;11.3&nbsp;kB                                      |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `█░░░░░░░░░░░░░░░░░░░`&nbsp;3.2%&nbsp;·&nbsp;381&nbsp;B                                         |
-| **dist/explain-MC5DUCnH.js**                                | 10.8&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;4.5&nbsp;kB&nbsp;·&nbsp;1.7%&nbsp;of&nbsp;the&nbsp;build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/explain.js           | `███████████████████░`&nbsp;97.1%&nbsp;·&nbsp;10.4&nbsp;kB                                      |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `█░░░░░░░░░░░░░░░░░░░`&nbsp;2.9%&nbsp;·&nbsp;323&nbsp;B                                         |
-| **dist/labels-B9-arylK.js**                                 | 10.3&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.8&nbsp;kB&nbsp;·&nbsp;1.6%&nbsp;of&nbsp;the&nbsp;build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/labels.js + 1 more   | `██████████████████░░`&nbsp;92.4%&nbsp;·&nbsp;9.6&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;7.6%&nbsp;·&nbsp;808&nbsp;B                                         |
-| **dist/labels2-IcEMztpK.js**                                | 10.0&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.9&nbsp;kB&nbsp;·&nbsp;1.6%&nbsp;of&nbsp;the&nbsp;build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/labels2.js           | `██████████████████░░`&nbsp;88.0%&nbsp;·&nbsp;8.8&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;12.0%&nbsp;·&nbsp;1.2&nbsp;kB                                       |
-| **dist/debug-C91shZhW.js**                                  | 8.4&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.1&nbsp;kB&nbsp;·&nbsp;1.3%&nbsp;of&nbsp;the&nbsp;build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/debug.js             | `██████████████████░░`&nbsp;89.7%&nbsp;·&nbsp;7.5&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;10.3%&nbsp;·&nbsp;886&nbsp;B                                        |
+| **All 27 files**                                            | 653.7&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;237.0&nbsp;kB                                               |
+| **dist/core-DcvbJ88t.js**                                   | 382.3&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;113.0&nbsp;kB&nbsp;·&nbsp;58.5%&nbsp;of&nbsp;the&nbsp;build |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/core.js              | `███████████████████░`&nbsp;94.8%&nbsp;·&nbsp;362.5&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `█░░░░░░░░░░░░░░░░░░░`&nbsp;5.2%&nbsp;·&nbsp;19.8&nbsp;kB                                       |
+| **dist/ltc-CeWYy0IZ.js**                                    | 68.7&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;47.9&nbsp;kB&nbsp;·&nbsp;10.5%&nbsp;of&nbsp;the&nbsp;build   |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/ltc.js               | `████████████████████`&nbsp;99.8%&nbsp;·&nbsp;68.6&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.2%&nbsp;·&nbsp;145&nbsp;B                                         |
+| **dist/passes-Cko5JYB7.js**                                 | 40.4&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;14.9&nbsp;kB&nbsp;·&nbsp;6.2%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/passes.js            | `███████████████████░`&nbsp;95.9%&nbsp;·&nbsp;38.7&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4.1%&nbsp;·&nbsp;1.6&nbsp;kB                                        |
+| **dist/splat-gpu-burn13je.js**                              | 16.0&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;5.9&nbsp;kB&nbsp;·&nbsp;2.4%&nbsp;of&nbsp;the&nbsp;build     |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/splat-gpu.js         | `███████████████████░`&nbsp;96.1%&nbsp;·&nbsp;15.4&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `█░░░░░░░░░░░░░░░░░░░`&nbsp;3.9%&nbsp;·&nbsp;630&nbsp;B                                         |
+| **dist/caustics-BkjWH6DS.js**                               | 13.5&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;4.4&nbsp;kB&nbsp;·&nbsp;2.1%&nbsp;of&nbsp;the&nbsp;build     |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/caustics.js          | `███████████████████░`&nbsp;94.4%&nbsp;·&nbsp;12.7&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `█░░░░░░░░░░░░░░░░░░░`&nbsp;5.6%&nbsp;·&nbsp;772&nbsp;B                                         |
+| **dist/effects-CQr4Mwvo.js**                                | 11.7&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.9&nbsp;kB&nbsp;·&nbsp;1.8%&nbsp;of&nbsp;the&nbsp;build     |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/effects.js           | `███████████████████░`&nbsp;96.5%&nbsp;·&nbsp;11.3&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `█░░░░░░░░░░░░░░░░░░░`&nbsp;3.5%&nbsp;·&nbsp;425&nbsp;B                                         |
+| **dist/explain-xnihNKkz.js**                                | 10.8&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;4.5&nbsp;kB&nbsp;·&nbsp;1.6%&nbsp;of&nbsp;the&nbsp;build     |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/explain.js           | `███████████████████░`&nbsp;97.0%&nbsp;·&nbsp;10.4&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `█░░░░░░░░░░░░░░░░░░░`&nbsp;3.0%&nbsp;·&nbsp;332&nbsp;B                                         |
+| **dist/labels-CBlhm3G6.js**                                 | 10.4&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.8&nbsp;kB&nbsp;·&nbsp;1.6%&nbsp;of&nbsp;the&nbsp;build     |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/labels.js + 1 more   | `██████████████████░░`&nbsp;92.3%&nbsp;·&nbsp;9.6&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;7.7%&nbsp;·&nbsp;824&nbsp;B                                         |
+| **dist/labels2-COYSjOFv.js**                                | 10.0&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.9&nbsp;kB&nbsp;·&nbsp;1.5%&nbsp;of&nbsp;the&nbsp;build     |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/labels2.js           | `█████████████████░░░`&nbsp;87.5%&nbsp;·&nbsp;8.8&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `███░░░░░░░░░░░░░░░░░`&nbsp;12.5%&nbsp;·&nbsp;1.3&nbsp;kB                                       |
+| **dist/debug-Bsn7fmQn.js**                                  | 8.5&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.1&nbsp;kB&nbsp;·&nbsp;1.3%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/debug.js             | `██████████████████░░`&nbsp;89.8%&nbsp;·&nbsp;7.6&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;10.2%&nbsp;·&nbsp;890&nbsp;B                                        |
 | **dist/parts-hooks-CJlo8AXt.js**                            | 8.3&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.2&nbsp;kB&nbsp;·&nbsp;1.3%&nbsp;of&nbsp;the&nbsp;build      |
 | &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/parts-hooks.js       | `████████████████████`&nbsp;99.1%&nbsp;·&nbsp;8.2&nbsp;kB                                       |
 | &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.9%&nbsp;·&nbsp;72&nbsp;B                                          |
-| **dist/text-BcHoFmHW.js**                                   | 7.9&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.7&nbsp;kB&nbsp;·&nbsp;1.3%&nbsp;of&nbsp;the&nbsp;build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/text.js              | `█████████████████░░░`&nbsp;85.5%&nbsp;·&nbsp;6.8&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `███░░░░░░░░░░░░░░░░░`&nbsp;14.5%&nbsp;·&nbsp;1.1&nbsp;kB                                       |
-| **dist/picking-BJhEe7Bg.js**                                | 7.3&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.1&nbsp;kB&nbsp;·&nbsp;1.2%&nbsp;of&nbsp;the&nbsp;build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/picking.js           | `████████████████░░░░`&nbsp;80.1%&nbsp;·&nbsp;5.9&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `████░░░░░░░░░░░░░░░░`&nbsp;19.9%&nbsp;·&nbsp;1.5&nbsp;kB                                       |
-| **dist/networkTopology-C31jt5mB.js**                        | 7.3&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.8&nbsp;kB&nbsp;·&nbsp;1.2%&nbsp;of&nbsp;the&nbsp;build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;src → networkTopology.ts            | `██████████████████░░`&nbsp;90.4%&nbsp;·&nbsp;6.6&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;9.6%&nbsp;·&nbsp;712&nbsp;B                                         |
-| **dist/keyboard-CyQQmhHP.js**                               | 7.0&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.6&nbsp;kB&nbsp;·&nbsp;1.1%&nbsp;of&nbsp;the&nbsp;build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/keyboard.js          | `██████████████████░░`&nbsp;91.8%&nbsp;·&nbsp;6.4&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;8.2%&nbsp;·&nbsp;584&nbsp;B                                         |
-| **dist/atlas-CbDn5iu2.js**                                  | 6.8&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.6&nbsp;kB&nbsp;·&nbsp;1.1%&nbsp;of&nbsp;the&nbsp;build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/atlas.js             | `██████████████████░░`&nbsp;91.0%&nbsp;·&nbsp;6.2&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;9.0%&nbsp;·&nbsp;629&nbsp;B                                         |
-| **dist/parts-materials-CqqnWu9-.js**                        | 6.7&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.5&nbsp;kB&nbsp;·&nbsp;1.1%&nbsp;of&nbsp;the&nbsp;build      |
+| **dist/text-BcHoFmHW.js**                                   | 7.9&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.7&nbsp;kB&nbsp;·&nbsp;1.2%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/text.js              | `███████████████████░`&nbsp;95.8%&nbsp;·&nbsp;7.6&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4.2%&nbsp;·&nbsp;339&nbsp;B                                         |
+| **dist/picking-B526rdpq.js**                                | 7.4&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.1&nbsp;kB&nbsp;·&nbsp;1.1%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/picking.js           | `██████████████████░░`&nbsp;90.9%&nbsp;·&nbsp;6.7&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;9.1%&nbsp;·&nbsp;688&nbsp;B                                         |
+| **dist/networkTopology-BkzujAYp.js**                        | 7.3&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.8&nbsp;kB&nbsp;·&nbsp;1.1%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;src → networkTopology.ts            | `██████████████████░░`&nbsp;89.9%&nbsp;·&nbsp;6.6&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;10.1%&nbsp;·&nbsp;753&nbsp;B                                        |
+| **dist/keyboard-DQCFDxb-.js**                               | 7.0&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.6&nbsp;kB&nbsp;·&nbsp;1.1%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/keyboard.js          | `██████████████████░░`&nbsp;91.4%&nbsp;·&nbsp;6.4&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;8.6%&nbsp;·&nbsp;614&nbsp;B                                         |
+| **dist/atlas-Dl6tOxQ8.js**                                  | 6.9&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.6&nbsp;kB&nbsp;·&nbsp;1.1%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/atlas.js             | `██████████████████░░`&nbsp;89.6%&nbsp;·&nbsp;6.2&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;10.4%&nbsp;·&nbsp;736&nbsp;B                                        |
+| **dist/parts-materials-CqqnWu9-.js**                        | 6.7&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.5&nbsp;kB&nbsp;·&nbsp;1.0%&nbsp;of&nbsp;the&nbsp;build      |
 | &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/parts-materials.js   | `████████████████████`&nbsp;98.7%&nbsp;·&nbsp;6.6&nbsp;kB                                       |
 | &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `░░░░░░░░░░░░░░░░░░░░`&nbsp;1.3%&nbsp;·&nbsp;86&nbsp;B                                          |
-| **dist/labelLayout-uWSHqZ4F.js**                            | 5.5&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.1&nbsp;kB&nbsp;·&nbsp;0.9%&nbsp;of&nbsp;the&nbsp;build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/labelLayout.js       | `███████████████████░`&nbsp;92.9%&nbsp;·&nbsp;5.1&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `█░░░░░░░░░░░░░░░░░░░`&nbsp;7.1%&nbsp;·&nbsp;403&nbsp;B                                         |
-| **dist/bloom-Dv0SRkC4.js**                                  | 5.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.9&nbsp;kB&nbsp;·&nbsp;0.8%&nbsp;of&nbsp;the&nbsp;build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/bloom.js             | `██████████░░░░░░░░░░`&nbsp;49.4%&nbsp;·&nbsp;2.5&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██████████░░░░░░░░░░`&nbsp;50.6%&nbsp;·&nbsp;2.6&nbsp;kB                                       |
-| **dist/networkDiagram-CXpjIaZi.js**                         | 4.1&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.9&nbsp;kB&nbsp;·&nbsp;0.7%&nbsp;of&nbsp;the&nbsp;build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;src → networkDiagram.ts             | `██████████████████░░`&nbsp;89.8%&nbsp;·&nbsp;3.7&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;10.2%&nbsp;·&nbsp;432&nbsp;B                                        |
-| **dist/world-DhT1qn4W.js**                                  | 3.6&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.8&nbsp;kB&nbsp;·&nbsp;0.6%&nbsp;of&nbsp;the&nbsp;build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/world.js             | `█████████████████░░░`&nbsp;85.5%&nbsp;·&nbsp;3.1&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `███░░░░░░░░░░░░░░░░░`&nbsp;14.5%&nbsp;·&nbsp;540&nbsp;B                                        |
-| **dist/snapshot-Dlo4470P.js**                               | 3.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.5&nbsp;kB&nbsp;·&nbsp;0.5%&nbsp;of&nbsp;the&nbsp;build      |
+| **dist/labelLayout-B1alMW5l.js**                            | 5.6&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.1&nbsp;kB&nbsp;·&nbsp;0.9%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/labelLayout.js       | `██████████████████░░`&nbsp;92.1%&nbsp;·&nbsp;5.1&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;7.9%&nbsp;·&nbsp;451&nbsp;B                                         |
+| **dist/bloom-Bp5TIYeo.js**                                  | 5.1&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.9&nbsp;kB&nbsp;·&nbsp;0.8%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/bloom.js             | `███████████████████░`&nbsp;96.1%&nbsp;·&nbsp;4.9&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `█░░░░░░░░░░░░░░░░░░░`&nbsp;3.9%&nbsp;·&nbsp;206&nbsp;B                                         |
+| **dist/networkDiagram-J8rRWcVC.js**                         | 4.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.9&nbsp;kB&nbsp;·&nbsp;0.6%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;src → networkDiagram.ts             | `██████████████████░░`&nbsp;89.2%&nbsp;·&nbsp;3.7&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;10.8%&nbsp;·&nbsp;460&nbsp;B                                        |
+| **dist/world-CfYgS1rW.js**                                  | 3.6&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.8&nbsp;kB&nbsp;·&nbsp;0.6%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/world.js             | `█████████████████░░░`&nbsp;86.0%&nbsp;·&nbsp;3.1&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `███░░░░░░░░░░░░░░░░░`&nbsp;14.0%&nbsp;·&nbsp;519&nbsp;B                                        |
+| **dist/snapshot-D3Y5BxSo.js**                               | 3.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.5&nbsp;kB&nbsp;·&nbsp;0.5%&nbsp;of&nbsp;the&nbsp;build      |
 | &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/snapshot.js          | `███████████████████░`&nbsp;93.8%&nbsp;·&nbsp;3.0&nbsp;kB                                       |
 | &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `█░░░░░░░░░░░░░░░░░░░`&nbsp;6.2%&nbsp;·&nbsp;204&nbsp;B                                         |
-| **dist/tooltip-CiYRSJvA.js**                                | 2.6&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.2&nbsp;kB&nbsp;·&nbsp;0.4%&nbsp;of&nbsp;the&nbsp;build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/tooltip.js           | `██████████████████░░`&nbsp;92.4%&nbsp;·&nbsp;2.4&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;7.6%&nbsp;·&nbsp;206&nbsp;B                                         |
-| **dist/ktx2-DlFMlyZO.js**                                   | 2.0&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;994&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build       |
-| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/ktx2.js              | `██████████████████░░`&nbsp;88.6%&nbsp;·&nbsp;1.7&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;11.4%&nbsp;·&nbsp;229&nbsp;B                                        |
+| **dist/tooltip-COpkqqVE.js**                                | 2.7&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.2&nbsp;kB&nbsp;·&nbsp;0.4%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/tooltip.js           | `██████████████████░░`&nbsp;91.1%&nbsp;·&nbsp;2.4&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;8.9%&nbsp;·&nbsp;244&nbsp;B                                         |
+| **dist/ktx2-CWIhHNQf.js**                                   | 1.8&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;953&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build       |
+| &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/ktx2.js              | `██████████████████░░`&nbsp;88.3%&nbsp;·&nbsp;1.6&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;11.7%&nbsp;·&nbsp;222&nbsp;B                                        |
 | **dist/hdr-B0v93Bdz.js**                                    | 1.7&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;870&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build       |
 | &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/hdr.js               | `██████████████████░░`&nbsp;91.3%&nbsp;·&nbsp;1.6&nbsp;kB                                       |
 | &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;8.7%&nbsp;·&nbsp;155&nbsp;B                                         |
 | **dist/layout-CmXF2F0Q.js**                                 | 1.4&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;725&nbsp;B&nbsp;·&nbsp;0.2%&nbsp;of&nbsp;the&nbsp;build       |
 | &nbsp;&nbsp;&nbsp;&nbsp;phoria2 → dist/layout.js            | `██████████████████░░`&nbsp;89.5%&nbsp;·&nbsp;1.3&nbsp;kB                                       |
 | &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `██░░░░░░░░░░░░░░░░░░`&nbsp;10.5%&nbsp;·&nbsp;153&nbsp;B                                        |
-| **dist/dpuse-tool-phoria2-visualiser.es.js**                | 567&nbsp;B&nbsp;·&nbsp;gzip&nbsp;263&nbsp;B&nbsp;·&nbsp;0.1%&nbsp;of&nbsp;the&nbsp;build        |
+| **dist/dpuse-tool-phoria2-visualiser.es.js**                | 567&nbsp;B&nbsp;·&nbsp;gzip&nbsp;265&nbsp;B&nbsp;·&nbsp;0.1%&nbsp;of&nbsp;the&nbsp;build        |
 | &nbsp;&nbsp;&nbsp;&nbsp;src → index.ts                      | `█████████████████░░░`&nbsp;86.2%&nbsp;·&nbsp;489&nbsp;B                                        |
 | &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON) | `███░░░░░░░░░░░░░░░░░`&nbsp;13.8%&nbsp;·&nbsp;78&nbsp;B                                         |
 
